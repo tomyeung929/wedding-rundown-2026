@@ -1,5 +1,5 @@
 # Wedding rundown
 
-Team rundown v5, updated 2026-11-29. Published with GitHub Pages.
+Team rundown v6, updated 2026-11-29 evening.
 
-Static snapshot; proposed timing changes and outstanding confirmations are labelled in the page.
+Confirmed 17 photo groups, family makeup timetable and MUA lunch. Static snapshot; remaining proposals are labelled.
