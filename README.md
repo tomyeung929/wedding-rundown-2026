@@ -1,5 +1,5 @@
 # Wedding rundown
 
-Team rundown v6, updated 2026-11-29 evening.
+Team rundown v7, updated 2026-11-30.
 
-Confirmed 17 photo groups, family makeup timetable and MUA lunch. Static snapshot; remaining proposals are labelled.
+Photo and video team arrive at 06:30 for detail shots. Groom and groomsmen prepare in the lobby at 07:00.
