@@ -1,5 +1,5 @@
 # Wedding rundown
 
-Team rundown v7, updated 2026-11-30.
+Team rundown v8, updated 2026-12-03.
 
-Photo and video team arrive at 06:30 for detail shots. Groom and groomsmen prepare in the lobby at 07:00.
+Personal task lookup for 11 team members and a whole-team overview, with shareable person links. Schedule confirmation labels are preserved.
